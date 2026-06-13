@@ -43,7 +43,10 @@ export default function Sidebar() {
         <ul className="space-y-2">
           {SIDEBAR_ITEMS.map((item) => {
             const Icon = item.icon;
-            const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
+            const active =
+                item.href === "/dashboard"
+                ? pathname === "/dashboard"
+                : pathname.startsWith(item.href);
 
             return (
               <li key={item.href}>
@@ -66,14 +69,17 @@ export default function Sidebar() {
       </nav>
 
       {!collapsed && (
-        <div className="border-t border-white/10 p-4">
-          <div className="rounded-xl p-3 text-xs" style={{ backgroundColor: COLORS.darker }}>
-            <p className="text-white/70">Last Updated</p>
-            <p className="mt-1 font-semibold text-white">11 Jun 2026</p>
-            <p className="text-white/70">06:30 PM</p>
-          </div>
+      <div className="px-4 pb-6">
+        <div
+          className="rounded-xl p-3 text-xs"
+          style={{ backgroundColor: COLORS.darker }}
+        >
+          <p className="text-white/70">Last Updated</p>
+          <p className="mt-1 font-semibold text-white">11 Jun 2026</p>
+          <p className="text-white/70">06:30 PM</p>
         </div>
-      )}
+      </div>
+    )}
     </aside>
   );
 }

@@ -1,3 +1,16 @@
+
+```
+ 
+<div>
+                  <label className="text-xs font-bold text-slate-500 block mb-1">परिस्थिती</label>
+                  <div className="w-full text-sm font-semibold text-slate-800 bg-slate-50 border border-gray-200 rounded-lg px-3 py-2 flex justify-between items-center">
+                    <span>{selectedRegion.metrics.status}</span>
+                    <span className="text-[10px] text-slate-400">▼</span>
+                  </div>
+                </div>
+ 
+bg-black
+ 
 ponents
  
 default

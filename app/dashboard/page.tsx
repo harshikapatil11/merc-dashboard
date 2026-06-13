@@ -58,7 +58,7 @@ export default function DashboardPage() {
         </div>
       </section>
 
-      <FilterBar />
+      {/* <FilterBar /> */}
 
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
         {dashboardKPIs.map((item) => (
@@ -72,6 +72,7 @@ export default function DashboardPage() {
         ))}
       </div>
 
+      {/* TOP GRID BLOCK: BarChart paired with the newly slotted DivisionMapCard */}
       <div className="grid gap-6 2xl:grid-cols-[1.25fr_0.75fr]">
         <BarChartCard
           title="Division-wise New Connections"
@@ -79,20 +80,21 @@ export default function DashboardPage() {
           data={divisionPerformance}
           unit="Publicly reported"
         />
-        <PieChartCard
-          title="Power Interruptions Analysis"
-          subtitle="Share of interruptions by primary cause"
-          data={interruptionBreakdown}
-        />
+        <DivisionMapCard />
       </div>
 
+      {/* BOTTOM GRID BLOCK: LineChart paired with the newly slotted PieChartCard */}
       <div className="grid gap-6 xl:grid-cols-[1.05fr_0.95fr]">
         <LineChartCard
           title="Weekly Performance Trend"
           subtitle="Applications and released connections over the recent reporting period"
           data={reliabilityTrend}
         />
-        <DivisionMapCard />
+        <PieChartCard
+          title="Power Interruptions Analysis"
+          subtitle="Share of interruptions by primary cause"
+          data={interruptionBreakdown}
+        />
       </div>
     </div>
   );
