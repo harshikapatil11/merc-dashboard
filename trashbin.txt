@@ -1,0 +1,128 @@
+ponents
+ 
+default
+ 
+import FilterBar from "@/components/filters/FilterBar";
+import KPICard from "@/components/cards/KPICard";
+
+import {
+  Users,
+  PlugZap,
+  Clock3,
+  IndianRupee,
+} from "lucide-react";
+
+export default function DashboardPage() {
+  return (
+    <div className="space-y-6">
+      <FilterBar />
+
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <KPICard
+          title="Applications Received"
+          value="12,540"
+          icon={<Users size={32} />}
+        />
+
+        <KPICard
+          title="Connections Released"
+          value="11,890"
+          icon={<PlugZap size={32} />}
+        />
+
+        <KPICard
+          title="Average Processing Time"
+          value="5.2 Days"
+          icon={<Clock3 size={32} />}
+        />
+
+        <KPICard
+          title="Charges Collected"
+          value="₹2.45 Cr"
+          icon={<IndianRupee size={32} />}
+        />
+      </div>
+
+      <div className="rounded-xl border bg-white p-8">
+        <h2 className="text-xl font-semibold">
+          Dashboard Charts Area
+        </h2>
+
+        <p className="mt-3 text-slate-500">
+          Recharts components will go here.
+        </p>
+      </div>
+    </div>
+  );
+}
+ 
+import FilterBar from "@/components/filters/FilterBar";
+import KPICard from "@/components/cards/KPICard";
+
+import {
+  Users,
+  PlugZap,
+  Clock3,
+  IndianRupee,
+} from "lucide-react";
+
+export default function DashboardPage() {
+  return (
+    <div className="space-y-6">
+      <FilterBar />
+
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <KPICard
+          title="Applications Received"
+          value="12,540"
+          icon={<Users size={32} />}
+        />
+
+        <KPICard
+          title="Connections Released"
+          value="11,890"
+          icon={<PlugZap size={32} />}
+        />
+
+        <KPICard
+          title="Average Processing Time"
+          value="5.2 Days"
+          icon={<Clock3 size={32} />}
+        />
+
+        <KPICard
+          title="Charges Collected"
+          value="₹2.45 Cr"
+          icon={<IndianRupee size={32} />}
+        />
+      </div>
+
+      <div className="rounded-xl border bg-white p-8">
+        <h2 className="text-xl font-semibold">
+          Dashboard Charts Area
+        </h2>
+
+        <p className="mt-3 text-slate-500">
+          Recharts components will go here.
+        </p>
+      </div>
+    </div>
+  );
+}
+ 
+@/components/layout/Header
+ 
+/sidebar
+ 
+headerBackground: "#FFFFFF",
+ 
+react.
+ 
+import { THEME } from "@/constants/theme";
+ 
+
+
+ 
+ const links = [
+        { name: "Home", href: "/" },
+ 
